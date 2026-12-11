@@ -1422,3 +1422,8 @@
         font-size: 0.9rem;
       }
     }
+
+/* Demo polish (Dec 2026): centered, sensibly sized video; section decorations kept off the screen edge */
+.video-wrapper { max-width: 860px; margin: 0 auto; }
+.why-us-enhanced { overflow: hidden; padding-left: 20px; padding-right: 20px; }
+body { overflow-x: clip; }
